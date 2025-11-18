@@ -937,6 +937,7 @@ html.with-fancybox body.hide-scrollbar {
     padding: 30px;
     -ms-flex-direction: column;
         flex-direction: column;
+    margin-top: -15px;
     max-height: calc(100dvh - 95px);
   }
   .nav .js-btn-popup-toggle.active + .js-popup-block {
