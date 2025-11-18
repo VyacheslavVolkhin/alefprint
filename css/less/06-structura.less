@@ -145,6 +145,7 @@ html.with-fancybox body.hide-scrollbar {
 	z-index: 99;
 	position: relative;
 	min-width: var(--min);
+	margin-bottom: 15px;
 
 }
 .header, .nav, .footer {
@@ -162,7 +163,6 @@ html.with-fancybox body.hide-scrollbar {
 }
 .header {
 	padding: 15px 0;
-	margin-bottom: 15px;
 	.inner-wrap {
 		display: flex;
 		align-items: center;
@@ -422,7 +422,6 @@ html.with-fancybox body.hide-scrollbar {
 			background: var(--clr-bg);
 			padding: 30px;
 			flex-direction: column;
-			margin-top: -15px;
 			max-height: calc(100dvh - 95px);
 		}
 		.js-btn-popup-toggle.active+.js-popup-block {
@@ -521,6 +520,9 @@ html.with-fancybox body.hide-scrollbar {
 	}
 }
 @media (min-width: 1024px) {
+	.header-outer-wrap {
+		margin-bottom: 30px;
+	}
 	.header {
 		padding: 20px 0;
 		margin-bottom: 0;
@@ -552,7 +554,6 @@ html.with-fancybox body.hide-scrollbar {
 	}
 	.nav {
 		display: block;
-		margin-bottom: 30px;
 		.inner-wrap {
 			padding-bottom: 10px;
 		}
