@@ -972,6 +972,11 @@ html.with-fancybox body.hide-scrollbar {
     padding: 4px 0;
   }
 }
+@media (max-width: 419px) {
+  .header .logo-inner-wrap {
+    width: 70px;
+  }
+}
 @media (min-width: 640px) {
   .header .soc-wrap {
     display: -ms-flexbox;
